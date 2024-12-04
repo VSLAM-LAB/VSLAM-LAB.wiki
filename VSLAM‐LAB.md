@@ -9,6 +9,12 @@ pixi run baseline-info droidslam
 pixi run baseline-info orbslam2
 ```
 
+# Experiment yaml file
+Options
+```
+Parameters: {verbose: 1, mode: rgbd, rgb_txt: rgbd_depth_anything_v2.txt}
+```
+
 # Depth Estimation tools
 ## Depth Anything V2
 
