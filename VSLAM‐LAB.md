@@ -8,6 +8,10 @@ pixi run baseline-info monogs
 pixi run baseline-info droidslam
 pixi run baseline-info orbslam2
 ```
+# Install Baselines
+pixi run git-clone <baseline>
+pixi run install <baseline>
+pixi run baseline-info <baseline>
 
 # Experiment yaml file
 Options
