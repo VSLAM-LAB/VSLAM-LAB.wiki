@@ -1,11 +1,9 @@
 Welcome to the VSLAM-LAB wiki!
 
 # Helpful Commands
-```
 * `pixi run print_datasets`: Lists all available datasets (e.g., RGBD-TUM, ETH3D) supported by VSLAM-LAB.
 
 * `pixi run print_baselines`: Lists all available SLAM baselines (e.g., ORB-SLAM2, DROID-SLAM) that can be installed and used.
-```
 
 # Install Baselines
 * `pixi run git-clone <baseline>`: Clones the source code of the selected SLAM baseline into the VSLAM-LAB environment.
