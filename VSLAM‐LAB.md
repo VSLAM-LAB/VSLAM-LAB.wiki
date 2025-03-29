@@ -2,22 +2,15 @@ Welcome to the VSLAM-LAB wiki!
 
 # Helpful Commands
 
-* `pixi run print_datasets` (default 5000): Specifies the scaling of depth values in the input (e.g., if reading 16-bit PNG files): input_depth = depth_scaling * depth_in_meters. The default of 5000 applies to the TUM RGB-D and ETH3D SLAM benchmark datasets.
+* `pixi run print_datasets`: Lists all available datasets (e.g., RGBD-TUM, ETH3D) supported by VSLAM-LAB.
 
-* `pixi run print_baselines` (default 5000): Specifies the scaling of depth values in the input (e.g., if reading 16-bit PNG files): input_depth = depth_scaling * depth_in_meters. The default of 5000 applies to the TUM RGB-D and ETH3D SLAM benchmark datasets.
-
-* `pixi run baseline-info <baseline>` (default 5000): Specifies the scaling of depth values in the input (e.g., if reading 16-bit PNG files): input_depth = depth_scaling * depth_in_meters. The default of 5000 applies to the TUM RGB-D and ETH3D SLAM benchmark datasets.
-```
-#Examples:
-pixi run baseline-info monogs
-pixi run baseline-info droidslam
-pixi run baseline-info orbslam2
+* `pixi run print_baselines`: Lists all available SLAM baselines (e.g., ORB-SLAM2, DROID-SLAM) that can be installed and used.
 ```
 
 # Install Baselines
-* `pixi run git-clone <baseline>` (default 5000): Specifies the scaling of depth values in the input (e.g., if reading 16-bit PNG files): input_depth = depth_scaling * depth_in_meters. The default of 5000 applies to the TUM RGB-D and ETH3D SLAM benchmark datasets
-* `pixi run install <baseline>` (default 5000): Specifies the scaling of depth values in the input (e.g., if reading 16-bit PNG files): input_depth = depth_scaling * depth_in_meters. The default of 5000 applies to the TUM RGB-D and ETH3D SLAM benchmark datasets
-* `pixi run baseline-info <baseline>` (default 5000): Specifies the scaling of depth values in the input (e.g., if reading 16-bit PNG files): input_depth = depth_scaling * depth_in_meters. The default of 5000 applies to the TUM RGB-D and ETH3D SLAM benchmark datasets
+* `pixi run git-clone <baseline>`: Clones the source code of the selected SLAM baseline into the VSLAM-LAB environment.
+* `pixi run install <baseline>`: Installs dependencies and compiles the selected baseline, making it ready for use.
+* `pixi run baseline-info <baseline>`: Shows detailed information about a specific SLAM baseline, such as compatible datasets, parameters, and evaluation tools.
 ```
 # Example
 pixi run git-clone orbslam2
