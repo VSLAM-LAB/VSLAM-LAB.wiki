@@ -15,6 +15,7 @@ pixi run git-clone <baseline>
 pixi run install <baseline>
 pixi run baseline-info <baseline>
 
+# Example
 pixi run git-clone orbslam2
 pixi run install orbslam2
 pixi run baseline-info orbslam2
