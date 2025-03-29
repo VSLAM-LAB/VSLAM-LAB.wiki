@@ -5,6 +5,7 @@ Welcome to the VSLAM-LAB wiki!
 * `pixi run print_baselines`: Lists all available SLAM baselines (e.g., ORB-SLAM2, DROID-SLAM) that can be installed and used.
 * `pixi run set-benchmark-path <path>`: Sets the root path where datasets are stored for running benchmarks. This path is used by VSLAM-LAB to locate dataset sequences.
 * `pixi run set-evaluation-path <path>`: Sets the root path where evaluation results and logs will be saved after running experiments.
+```
 # Example
 pixi run set-benchmark-path /media/${USER}/data
 pixi run set-evaluation-path /media/${USER}/data
