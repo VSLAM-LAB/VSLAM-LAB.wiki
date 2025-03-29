@@ -4,9 +4,15 @@ Welcome to the VSLAM-LAB wiki!
 
 ```
 pixi run baseline-info <baseline>
+
+#Examples:
 pixi run baseline-info monogs
 pixi run baseline-info droidslam
 pixi run baseline-info orbslam2
+
+pixi run print_datasets
+
+pixi run print_baselines
 ```
 
 # Install Baselines
