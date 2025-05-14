@@ -20,3 +20,10 @@ pixi run git-clone orbslam2
 pixi run install orbslam2
 pixi run baseline-info orbslam2
 ```
+# To do's
+- [ ] VI Extension
+- [ ] Include Semantic Segmentation
+- [ ] Include casual video calibration
+- [ ] Include newer datasets ...
+- [ ] Include DSO
+- [ ] Include ARIEL dataset: https://github.com/ntnu-arl/underwater-datasets
