@@ -27,3 +27,4 @@ pixi run baseline-info orbslam2
 - [ ] Include newer datasets ...
 - [ ] Include DSO
 - [ ] Include ARIEL dataset: https://github.com/ntnu-arl/underwater-datasets
+- [ ] Standardized dataset derived classes
