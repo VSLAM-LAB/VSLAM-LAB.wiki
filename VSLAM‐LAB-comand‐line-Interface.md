@@ -1,4 +1,4 @@
-## VSLAM‐LAB Pipeline Commands
+## Pipeline Commands
 Instead of running the full VSLAM-LAB pipeline, you can interact with datasets and baselines using the commands below:
 
 ```bash
@@ -25,7 +25,7 @@ pixi run evaluate-exp <exp_yaml>                         # Example: pixi run eva
 pixi run compare-exp <exp_yaml>                          # Example: pixi run compare-exp configs/exp_vslamlab.yaml
 
 ```
-## VSLAM-LAB Info Functions
+## Info Functions
 ```bash
 pixi run baseline-info <baseline>
 pixi run print-baselines
