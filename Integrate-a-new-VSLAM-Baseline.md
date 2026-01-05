@@ -1,5 +1,3 @@
-# Integrate a new VSLAM Baseline
-
 In VSLAM-LAB, we support two integration modes for every baseline to accommodate different use cases:
 1. Executable Mode (e.g., `vggtslam`): The baseline is included as a standard Conda/Pixi dependency. This mode is faster to set up and less prone to compilation errors.
 
