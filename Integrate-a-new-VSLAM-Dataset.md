@@ -1,5 +1,3 @@
-# Integrate a new VSLAM Dataset 
-
 In VSLAM-LAB, datasets are stored in the **VSLAM-LAB-Benchmark** folder. By default, this folder is created in the same parent directory as the VSLAM-LAB repository.
 
 To illustrate the integration process, this guide uses the integration of the **ETH3D dataset** into VSLAM-LAB as a concrete example. You can follow the steps below to replicate this structure for your own dataset.
