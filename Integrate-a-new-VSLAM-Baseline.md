@@ -131,4 +131,14 @@ from Baselines.baseline_files.baseline_vggtslam import VGGTSLAM_baseline_dev
 * Update Documentation: Add the new baseline to the comparison table in the main README.md.
 
 ## Create a Conda Package (Optional)
+If you wish to package your VSLAM system integration for easier distribution and reproducibility, you can create a Conda package. VSLAM-LAB utilizes `rattler-build` to streamline this process.
 
+You can find instructions, along with `recipe.yaml` and `build.sh` examples specifically created for VSLAM-LAB, in the [VSLAM-LAB Conda Packages repository](https://github.com/VSLAM-LAB/conda-packages).
+
+Quick Reference
+
+A typical Conda package requires two primary files:
+
+    `recipe.yaml`: Defines the package metadata, dependencies, and source code location.
+
+    `build.sh`: The shell script that executes the build steps (e.g., CMake commands).
