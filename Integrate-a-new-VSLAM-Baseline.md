@@ -135,10 +135,7 @@ If you wish to package your VSLAM system integration for easier distribution and
 
 You can find instructions, along with `recipe.yaml` and `build.sh` examples specifically created for VSLAM-LAB, in the [VSLAM-LAB Conda Packages repository](https://github.com/VSLAM-LAB/conda-packages).
 
-Quick Reference
-
 A typical Conda package requires two primary files:
+* `recipe.yaml`: Defines the package metadata, dependencies, and source code location.
 
-    `recipe.yaml`: Defines the package metadata, dependencies, and source code location.
-
-    `build.sh`: The shell script that executes the build steps (e.g., CMake commands).
+* `build.sh`: The shell script that executes the build steps (e.g., CMake commands).
